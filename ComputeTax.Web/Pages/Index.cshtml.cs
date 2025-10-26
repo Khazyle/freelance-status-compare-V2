@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 using System.Globalization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using ComputeTax.Web.Models;
 
 namespace ComputeTax.Web.Pages;
 
@@ -25,6 +26,9 @@ public class IndexModel : PageModel
     [Range(0, 10_000_000, ErrorMessage = "Valeur invalide")]
     public decimal ChargesProfessionnellesAnnuelles { get; set; }
 
+    [BindProperty]
+    public List<StatutOption> Options { get; set; } = new();
+
     public decimal GrossRevenue { get; private set; }
     public decimal NetRevenue { get; private set; }
 
@@ -36,8 +40,9 @@ public class IndexModel : PageModel
         // Defaults
         Tjm = 600m;
         JoursTravailles = 215;
-        PartsFiscales = 1m;
-        ChargesProfessionnellesAnnuelles = 0m;
+        PartsFiscales = 2m;
+        ChargesProfessionnellesAnnuelles = 10000m;
+        Options = StatutDefaults.DefaultOptions();
 
         Compute();
     }
@@ -46,7 +51,7 @@ public class IndexModel : PageModel
     {
         if (!ModelState.IsValid)
         {
-            // Keep results consistent even on invalid state (recompute with current values)
+            if (Options == null || Options.Count == 0) Options = StatutDefaults.DefaultOptions();
             Compute();
             return;
         }

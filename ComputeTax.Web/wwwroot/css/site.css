@@ -60,3 +60,48 @@ body {
 .footer {
   background: #f8f9fa;
 }
+
+/* --- Modern table styles for statuts --- */
+.table-modern {
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.table-modern thead th {
+  background: #f5f7fb;
+  color: #2d3436;
+  border: none;
+  font-weight: 600;
+}
+.table-modern tbody tr + tr td { border-top: 1px solid #f0f2f5; }
+.table-modern td, .table-modern th { padding: 1rem; }
+
+.statut-badge {
+  color: #fff;
+  font-weight: 600;
+  padding: .5rem .75rem;
+  border-radius: .75rem;
+}
+.statut-badge.micro { background: #7a5cff; }
+.statut-badge.ei { background: #00b894; }
+.statut-badge.eurl { background: #ff7675; }
+.statut-badge.sasu { background: #0984e3; }
+.statut-badge.portage { background: #fdcb6e; color: #2d3436; }
+
+/* Typography and UI polish */
+body, button, input, select, textarea {
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+}
+
+.na-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f3f5;
+  color: #6c757d;
+  border-radius: 999px;
+  padding: .25rem .5rem;
+  min-width: 2.25rem;
+}
