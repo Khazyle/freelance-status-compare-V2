@@ -1,0 +1,75 @@
+# ---- OS files ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- Build outputs ----
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+*.cache/
+
+# ---- .NET / Visual Studio ----
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.jfm
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Rider / ReSharper / JetBrains
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+# Visual Studio Code (workspace-local settings)
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+*.coverage
+*.coveragexml
+coverage*
+
+# ASP.NET Core
+# If using LibMan for client libraries
+wwwroot/lib/
+libman.json.cache
+
+# Node (if any frontend tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Publish / dist
+publish/
+dist/
+
+# Temporary files
+*.tmp
+*.tmp.*
+~$*
+
