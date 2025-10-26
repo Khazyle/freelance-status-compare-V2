@@ -29,3 +29,34 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+/* --- Custom theme for modern colorful look --- */
+.app-navbar {
+  background: linear-gradient(135deg, #6a5acd 0%, #00c2ff 100%) !important;
+}
+.app-navbar .nav-link, .app-navbar .navbar-brand {
+  color: #ffffff !important;
+}
+.app-navbar .nav-link.active, .app-navbar .nav-link:hover {
+  color: #ffe;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #6a5acd 0%, #00c2ff 100%);
+  border: none;
+}
+.btn-primary:hover {
+  filter: brightness(0.95);
+}
+
+.card {
+  border: none;
+  border-radius: 0.75rem;
+}
+.card .card-title {
+  color: #3b3b3b;
+}
+
+.footer {
+  background: #f8f9fa;
+}
